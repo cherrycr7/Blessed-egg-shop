@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<!-- saved from url=(0041)http://127.0.0.1:5500/index.html#products -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="icon" type="image/png" href="http://127.0.0.1:5500/profile.jpeg">
+    
+ <!-- GOOGLE INDEXING -->
+<meta name="robots" content="index, follow">
+
+<!-- WEBSITE IMAGE PREVIEW -->
+<meta itemprop="name" content="Egg Blessed Shop">
+<meta itemprop="description" content="Shop fresh Kienyeji, Improved Kienyeji, Layers and Broiler eggs at Egg Blessed Shop in Nairobi. Affordable prices, tray and retail orders available. Find us along Wanyee Road near Alba Apartments. Call or WhatsApp us today!">
+<meta itemprop="image" content="https://cherrycr7.github.io/Egg-Blessed-Shop/nprofile.jpeg">
+
+<!-- GOOGLE / SOCIAL SHARING PREVIEW -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Egg Blessed Shop | Premium Fresh Eggs">
+<meta property="og:description" content="Get fresh, quality Kienyeji, Improved Kienyeji, Layers and Broiler eggs at affordable prices. Buy by the tray or retail. Serving Wanyee Road and Nairobi. Contact Egg Blessed Shop today!">
+<meta property="og:image" content="https://cherrycr7.github.io/Egg-Blessed-Shop/nprofile.jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://cherrycr7.github.io/Egg-Blessed-Shop/">
+<meta property="og:site_name" content="Egg Blessed Shop">
+
+<!-- WHATSAPP / FACEBOOK / TWITTER -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Egg Blessed Shop">
+<meta name="twitter:description" content="Fresh Kienyeji, Improved Kienyeji, Layers and Broiler eggs at affordable prices in Nairobi. Tray and retail orders available.">
+<meta name="twitter:image" content="https://cherrycr7.github.io/Egg-Blessed-Shop/nprofile.jpeg">
+
+<style>
+:root {
+    --black: #080808;
+    --dark: #141414;
+    --gold: #D6A52B;
+    --light-gold: #FFD76A;
+    --white: #ffffff;
+    --grey: #cccccc;
+    --background-image: url("background.jpeg");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--white);
+    background-color: var(--black);
+    background-image:
+        linear-gradient(rgba(0,0,0,.84),rgba(0,0,0,.90)),
+        var(--background-image);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button { cursor: pointer; }
+
+/* HEADER */
+
+header {
+    background: rgba(0,0,0,.96);
+    border-bottom: 1px solid var(--gold);
+    padding: 17px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    display: block;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.header-btn {
+    border: 1px solid var(--gold);
+    color: var(--light-gold);
+    padding: 11px 20px;
+    border-radius: 30px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 500px;
+    padding: 70px 7%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg,
+            rgba(0,0,0,.95),
+            rgba(0,0,0,.60),
+            rgba(0,0,0,.12)),
+        url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid var(--gold);
+}
+
+.hero-content { max-width: 600px; }
+
+.hero small {
+    color: var(--light-gold);
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: Georgia,serif;
+    font-size: clamp(38px,5vw,65px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero h1 span { color: var(--light-gold); }
+
+.hero p {
+    color: #eee;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: linear-gradient(135deg,#FFE18A,#D69A16,#FFD76A);
+    color: #080808;
+    padding: 15px 30px;
+    border-radius: 30px;
+    margin-top: 25px;
+    font-weight: bold;
+    border: none;
+}
+
+.gold-btn:hover {
+    box-shadow: 0 5px 25px rgba(214,165,43,.4);
+    transform: translateY(-2px);
+}
+
+/* SPECIAL OFFERS */
+
+.offers-section {
+    padding: 45px 7% 55px;
+    background: rgba(0,0,0,.88);
+    border-bottom: 1px solid rgba(214,165,43,.35);
+}
+
+.offers-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.offers-heading h2 {
+    color: var(--light-gold);
+    font-family: Georgia,serif;
+    font-size: 32px;
+    margin-bottom: 9px;
+}
+
+.offers-heading p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.offer-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.offer-star {
+    width: 225px;
+    height: 225px;
+    background: radial-gradient(circle at 35% 25%, #ff5555, #d00000 60%, #850000);
+    clip-path: polygon(
+        50% 0%, 61% 12%, 75% 4%, 79% 19%,
+        96% 19%, 91% 35%, 100% 50%,
+        91% 64%, 96% 81%, 79% 81%,
+        75% 96%, 61% 88%, 50% 100%,
+        39% 88%, 25% 96%, 21% 81%,
+        4% 81%, 9% 64%, 0% 50%,
+        9% 35%, 4% 19%, 21% 19%,
+        25% 4%, 39% 12%
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,.5));
+    transition: transform .3s;
+}
+
+.offer-star:hover {
+    transform: scale(1.06) rotate(-2deg);
+}
+
+.offer-star .offer-label {
+    color: white;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.offer-old {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: line-through;
+    text-decoration-color: #ff2222;
+    text-decoration-thickness: 3px;
+    margin-bottom: 5px;
+}
+
+.offer-new {
+    color: #FFE18A;
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.offer-unit {
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+.offer-tag {
+    color: white;
+    font-size: 11px;
+    font-weight: 900;
+    background: #800000;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-top: 9px;
+    letter-spacing: 1px;
+}
+
+/* SECTIONS */
+
+section { padding: 65px 7%; }
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h2 {
+    color: var(--light-gold);
+    font-family: Georgia,serif;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.heading p { color: var(--grey); }
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.product {
+    background: rgba(10,10,10,.96);
+    border: 1px solid rgba(214,165,43,.6);
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: .3s;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+    border-color: var(--light-gold);
+}
+
+.product img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #292318;
+}
+
+.product-info { padding: 20px 12px; }
+
+.product h3 {
+    font-family: Georgia,serif;
+    margin-bottom: 12px;
+}
+
+.product p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.price {
+    color: var(--light-gold);
+    font-size: 19px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.product button {
+    width: 95%;
+    border: none;
+    border-radius: 30px;
+    padding: 12px;
+    font-weight: bold;
+    background: linear-gradient(135deg,#FFE18A,#D69A16);
+}
+
+/* ORDER FORM */
+
+.order-section { padding: 55px 5%; }
+
+.order-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+    border: 2px solid var(--gold);
+    border-radius: 18px;
+    background: rgba(0,0,0,.96);
+    display: grid;
+    grid-template-columns: .8fr 1.5fr;
+    gap: 30px;
+}
+
+.order-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.order-intro h2 {
+    color: var(--light-gold);
+    font-family: Georgia,serif;
+    font-size: 40px;
+}
+
+.order-intro p {
+    color: var(--grey);
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.order-intro img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.order-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--light-gold);
+    font-size: 13px;
+}
+
+.form-group input,
+.form-group select {
+    background: #151515;
+    color: white;
+    border: 1px solid #80621f;
+    padding: 14px;
+    border-radius: 7px;
+    width: 100%;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--light-gold);
+}
+
+.form-group select option { background: #111; }
+
+.full { grid-column: 1/-1; }
+
+.total-box {
+    background: #17130a;
+    border: 1px solid var(--gold);
+    padding: 18px;
+    border-radius: 9px;
+    line-height: 2;
+}
+
+.total-box strong,
+.total-box h3 { color: var(--light-gold); }
+
+.total-box h3 { font-size: 23px; }
+
+.whatsapp-btn {
+    width: 100%;
+    background: linear-gradient(135deg,#FFE18A,#D69A16);
+    color: black;
+    border: none;
+    padding: 17px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* ABOUT */
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about h2 {
+    font-family: Georgia,serif;
+    color: var(--light-gold);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: var(--grey);
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    border-top: 2px solid var(--gold);
+    text-align: center;
+    padding: 40px 7%;
+}
+
+footer h2 {
+    color: var(--light-gold);
+    font-family: Georgia,serif;
+    font-size: 28px;
+}
+
+footer p {
+    color: var(--grey);
+    margin-top: 12px;
+    line-height: 1.7;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.call-btn {
+    background: #D6A52B;
+    color: #080808;
+}
+
+.wa-btn {
+    background: #25D366;
+    color: white;
+}
+
+.contact-btn:hover {
+    transform: translateY(-3px);
+    opacity: .9;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: var(--gold);
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+    .products { grid-template-columns: repeat(2,1fr); }
+
+    .order-container { grid-template-columns: 1fr; }
+
+    .offer-star {
+        width: 190px;
+        height: 190px;
+    }
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        padding: 17px 10px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    nav a { font-size: 12px; }
+
+    .hero {
+        min-height: 420px;
+        padding: 45px 6%;
+        background-position: 60% center;
+    }
+
+    .hero p { font-size: 15px; }
+
+    section { padding: 45px 5%; }
+
+    .heading h2 { font-size: 29px; }
+
+    .products { gap: 12px; }
+
+    .product img { height: 125px; }
+
+    .product-info { padding: 13px 7px; }
+
+    .product h3 { font-size: 15px; }
+
+    .product p { font-size: 12px; }
+
+    .price { font-size: 15px; }
+
+    .product button {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+
+    .order-container { padding: 18px; }
+
+    .order-form { grid-template-columns: 1fr; }
+
+    .full { grid-column: auto; }
+
+    body { background-attachment: scroll; }
+
+    .offers-section { padding: 40px 4%; }
+
+    .offers-heading h2 { font-size: 26px; }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .offer-star {
+        width: 220px;
+        height: 220px;
+    }
+
+    .offer-new { font-size: 32px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="http://127.0.0.1:5500/index.html#home" class="logo">
+        <img src="./index_files/nprofile.jpeg" alt="Egg Blessed Shop Logo">
+    </a>
+
+    <nav>
+        <a href="http://127.0.0.1:5500/index.html#home">Home</a>
+        <a href="http://127.0.0.1:5500/index.html#products">Our Eggs</a>
+        <a href="http://127.0.0.1:5500/index.html#offers">Special Offers</a>
+        <a href="http://127.0.0.1:5500/index.html#about">About Us</a>
+        <a href="http://127.0.0.1:5500/index.html#contact">Contact</a>
+    </nav>
+
+    <a href="http://127.0.0.1:5500/index.html#order" class="header-btn">Order Now</a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <small>FARM FRESH • PREMIUM QUALITY</small>
+        <h1>
+            Fresh Eggs,<br>
+            <span>Quality You Can Trust</span>
+        </h1>
+        <p>
+            Quality eggs at affordable prices.
+            Freshness and nutrition in every egg.
+        </p>
+        <a href="http://127.0.0.1:5500/index.html#products" class="gold-btn">🛒 SHOP NOW →</a>
+    </div>
+</section>
+
+<!-- SPECIAL OFFERS -->
+
+<section class="offers-section" id="offers">
+    <div class="offers-heading">
+        <h2>🔥 Special Offers &amp; Discounts</h2>
+        <p>Enjoy our limited-time promotional prices!</p>
+    </div>
+
+    <div class="offers-grid">
+
+        <div class="offer-item">
+            <div class="offer-star">
+                <div class="offer-label">Improved Kienyeji</div>
+                <div class="offer-old">KSh 500</div>
+                <div class="offer-new">480</div>
+                <div class="offer-unit">PER TRAY</div>
+                <div class="offer-tag">SPECIAL OFFER</div>
+            </div>
+        </div>
+
+        <div class="offer-item">
+            <div class="offer-star">
+                <div class="offer-label">Layers Eggs</div>
+                <div class="offer-old">KSh 480</div>
+                <div class="offer-new">450</div>
+                <div class="offer-unit">PER TRAY</div>
+                <div class="offer-tag">SPECIAL OFFER</div>
+            </div>
+        </div>
+
+        <div class="offer-item">
+            <div class="offer-star">
+                <div class="offer-label">Kienyeji Eggs</div>
+                <div class="offer-old">KSh 1,000</div>
+                <div class="offer-new">900</div>
+                <div class="offer-unit">PER TRAY</div>
+                <div class="offer-tag">SPECIAL OFFER</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="products">
+    <div class="heading">
+        <h2>Our Eggs</h2>
+        <p>Fresh. Healthy. Nutritious.</p>
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="./index_files/kienyeji.jpeg" alt="Kienyeji Eggs">
+            <div class="product-info">
+                <h3>Kienyeji Eggs</h3>
+                <p>Fresh traditional free-range eggs.</p>
+                <div class="price">KSh 900 / Tray</div>
+                <button onclick="chooseProduct('kienyeji')">Order Now</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./index_files/improved.jpeg" alt="Improved Kienyeji Eggs">
+            <div class="product-info">
+                <h3>Improved Kienyeji</h3>
+                <p>Quality eggs in medium and large sizes.</p>
+                <div class="price">From KSh 480</div>
+                <button onclick="chooseProduct('improved')">Order Now</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./index_files/layers.jpeg" alt="Layers and Broiler Eggs">
+            <div class="product-info">
+                <h3>Layers / Broiler Eggs</h3>
+                <p>Fresh eggs available in different sizes.</p>
+                <div class="price">From KSh 450</div>
+                <button onclick="chooseProduct('layers')">Order Now</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./index_files/retail.jpeg" alt="Retail Eggs">
+            <div class="product-info">
+                <h3>Retail Eggs</h3>
+                <p>Buying just a few eggs? We sell retail.</p>
+                <div class="price">KSh 35 / 2 Eggs</div>
+                <button onclick="chooseProduct('retail')">Order Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ORDER FORM -->
+
+<section class="order-section" id="order">
+    <div class="order-container">
+
+        <div class="order-intro">
+            <h2>Place Your Order Today!</h2>
+            <p>
+                Simple and fast ordering.
+                Select your eggs, enter your details
+                and send your order directly through WhatsApp.
+            </p>
+            <img src="./index_files/new.png" alt="Fresh eggs">
+        </div>
+
+        <div class="order-form">
+
+            <div class="form-group">
+                <label>Your Name *</label>
+                <input type="text" id="customer" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="tel" id="phone" placeholder="Enter phone number">
+            </div>
+
+            <div class="form-group">
+                <label>Product</label>
+                <select id="product" onchange="updateOptions()">
+                    <option value="improved">Improved Kienyeji</option>
+                    <option value="kienyeji">Kienyeji Eggs</option>
+                    <option value="layers">Layers / Broiler Eggs</option>
+                    <option value="retail">Retail Eggs</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Size</label>
+                <select id="size" onchange="calculateTotal()">
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Quantity</label>
+                <input type="number" id="quantity" value="1" min="1" step="1" oninput="calculateTotal()">
+            </div>
+
+            <div class="form-group">
+                <label>Order Type</label>
+                <select id="orderType" onchange="calculateTotal()">
+                    <option value="tray">Full Tray</option>
+                    <option value="retail">Retail (2 Eggs per Pack)</option>
+                </select>
+            </div>
+
+            <div class="total-box full">
+                <p>Product Total: <strong id="subtotal">KSh 480</strong></p>
+                <h3>Total: <span id="grandTotal">KSh 480</span></h3>
+            </div>
+
+            <div class="full">
+                <button class="whatsapp-btn" onclick="placeOrder()">
+                    ☎ ORDER VIA WHATSAPP
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="about">
+        <h2>About Egg Blessed Shop</h2>
+        <p>
+            Welcome to Egg Blessed Shop, your trusted
+            source for fresh quality eggs in Nairobi.
+
+            We offer Kienyeji, Improved Kienyeji,
+            Layers and Broiler eggs at affordable prices.
+
+            Whether you need a single retail pack
+            or a full tray, we are ready to serve you.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<footer id="contact">
+    <h2>🥚 Egg Blessed Shop</h2>
+    <p>Freshness You Can Trust.</p>
+    <p>
+        Nairobi, Wanyee Road,<br>
+        Near Alba Apartments
+    </p>
+
+    <p>Call: +254 723 705 627</p>
+    <p>WhatsApp: +254 113 296 359</p>
+
+    <div class="contact-buttons">
+        <a class="contact-btn call-btn" href="tel:+254723705627">
+            📞 CALL US
+        </a>
+
+        <a class="contact-btn wa-btn" href="https://wa.me/254113296359" target="_blank" rel="noopener">
+            💬 WHATSAPP US
+        </a>
+    </div>
+
+    <p>We look forward to serving you.</p>
+
+    <div class="copyright">
+        ©️ 2026 Egg Blessed Shop. All Rights Reserved.
+    </div>
+</footer>
+
+<script>
+
+/* PRODUCT PRICES */
+
+const prices = {
+    kienyeji: {
+        medium: 900,
+        large: 900
+    },
+    improved: {
+        medium: 480,
+        large: 480
+    },
+    layers: {
+        medium: 450,
+        large: 450
+    },
+    retail: {
+        medium: 35,
+        large: 35
+    }
+};
+
+/* WHATSAPP NUMBER - EXISTING NUMBER */
+
+const WHATSAPP_NUMBER = "254113296359";
+
+/* PRODUCT NAMES */
+
+const productNames = {
+    kienyeji: "Kienyeji Eggs",
+    improved: "Improved Kienyeji Eggs",
+    layers: "Layers / Broiler Eggs",
+    retail: "Retail Eggs"
+};
+
+/* SELECT PRODUCT */
+
+function chooseProduct(product) {
+    document.getElementById("product").value = product;
+    updateOptions();
+
+    document.getElementById("order").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+/* UPDATE PRODUCT OPTIONS */
+
+function updateOptions() {
+    const product = document.getElementById("product").value;
+    const size = document.getElementById("size");
+    const orderType = document.getElementById("orderType");
+
+    if (product === "kienyeji" || product === "retail") {
+        size.value = "medium";
+        size.disabled = true;
+    } else {
+        size.disabled = false;
+    }
+
+    if (product === "retail") {
+        orderType.value = "retail";
+        orderType.disabled = true;
+    } else {
+        orderType.disabled = false;
+    }
+
+    calculateTotal();
+}
+
+/* CALCULATE TOTAL - NO DELIVERY CHARGES */
+
+function calculateTotal() {
+    const product = document.getElementById("product").value;
+    const size = document.getElementById("size").value;
+
+    const quantity = Math.max(
+        1,
+        parseInt(document.getElementById("quantity").value) || 1
+    );
+
+    const orderType = document.getElementById("orderType").value;
+
+    const unitPrice = orderType === "retail"
+        ? 35
+        : prices[product][size];
+
+    const subtotal = unitPrice * quantity;
+
+    document.getElementById("subtotal").textContent =
+        "KSh " + subtotal.toLocaleString();
+
+    document.getElementById("grandTotal").textContent =
+        "KSh " + subtotal.toLocaleString();
+}
+
+/* WHATSAPP ORDER */
+
+function placeOrder() {
+    const name = document.getElementById("customer").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const product = document.getElementById("product").value;
+    const size = document.getElementById("size").value;
+
+    const quantity = Math.max(
+        1,
+        parseInt(document.getElementById("quantity").value) || 1
+    );
+
+    const orderType = document.getElementById("orderType").value;
+
+    if (!name || !phone) {
+        alert("Please enter your name and phone number.");
+        return;
+    }
+
+    const unitPrice = orderType === "retail"
+        ? 35
+        : prices[product][size];
+
+    const subtotal = unitPrice * quantity;
+
+    const message = `
+🥚 NEW ORDER - EGG BLESSED SHOP
+
+Customer: ${name}
+Phone: ${phone}
+
+Product: ${productNames[product]}
+Size: ${orderType === "retail" ? "Retail (2 eggs per pack)" : size}
+Quantity: ${quantity}
+
+TOTAL: KSh ${subtotal.toLocaleString()}
+
+Thank you for choosing Egg Blessed Shop!
+`;
+
+    const whatsappURL =
+        "https://wa.me/" +
+        WHATSAPP_NUMBER +
+        "?text=" +
+        encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+}
+
+/* START WEBSITE */
+
+updateOptions();
+
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body></html>
