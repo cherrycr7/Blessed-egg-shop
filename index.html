@@ -138,19 +138,18 @@ nav a:hover {
     white-space: nowrap;
 }
 
-/* HERO */
+/* HERO SECTION WITH HOMEPAGE IMAGE */
 
 .hero {
     width: 100%;
     min-height: 500px;
     padding: 70px 7%;
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
     align-items: center;
+    gap: 45px;
     background:
-        linear-gradient(90deg,
-            rgba(0,0,0,.95),
-            rgba(0,0,0,.60),
-            rgba(0,0,0,.12)),
+        linear-gradient(90deg, rgba(0,0,0,.96), rgba(0,0,0,.88)),
         url("fresh.jpeg");
     background-size: cover;
     background-position: center;
@@ -160,6 +159,18 @@ nav a:hover {
 .hero-content {
     width: 100%;
     max-width: 600px;
+}
+
+.hero-picture {
+    width: 100%;
+    max-width: 520px;
+    height: 340px;
+    justify-self: end;
+    display: block;
+    object-fit: cover;
+    border: 2px solid var(--gold);
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.55);
 }
 
 .hero small {
@@ -684,12 +695,21 @@ footer p {
         font-size: 12px;
     }
 
-    /* MOBILE HERO */
+    /* MOBILE HERO AND HOMEPAGE IMAGE */
 
     .hero {
-        min-height: 420px;
-        padding: 50px 6%;
+        min-height: 0;
+        padding: 45px 6%;
+        grid-template-columns: 1fr;
+        gap: 28px;
         background-position: 60% center;
+    }
+
+    .hero-picture {
+        width: 100%;
+        max-width: none;
+        height: 250px;
+        justify-self: stretch;
     }
 
     .hero small {
@@ -933,6 +953,7 @@ footer p {
         padding: 13px 10px;
     }
 }
+
 </style>
 </head>
 
@@ -958,7 +979,7 @@ footer p {
 
 </header>
 
-<!-- HERO -->
+<!-- HERO WITH HOMEPAGE PICTURE -->
 
 <section class="hero" id="home">
 
@@ -981,6 +1002,14 @@ footer p {
         </a>
 
     </div>
+
+    <!-- CHANGE THIS IMAGE NAME TO USE ANOTHER PICTURE -->
+
+    <img
+        class="hero-picture"
+        src="new.png"
+        alt="Fresh eggs at Egg Blessed Shop"
+    >
 
 </section>
 
